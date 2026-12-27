@@ -1,2 +1,83 @@
-.lab{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:safe center;padding:10px 0 10px 20px}.lab>svg.diagram{width:100%;height:auto;min-height:130px;max-height:77%;overflow:hidden}.lab .flex,.nodes{justify-content:center;font-size:12px}.nodes{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:12px 0}.nodes button{background:var(--soft);color:var(--muted);font-size:12px;max-width:220px;border-radius:7px;padding:7px 9px}.nodes .active{color:var(--aqua);background:var(--tint);box-shadow:inset 0 0 0 1px var(--aqua)}.hot{cursor:pointer}.diagram text{font-weight:550;pointer-events:none}.lab .tag{padding:7px 12px}.lab input{vertical-align:middle}.lab small{text-align:center}.lab select{max-width:90%}.lab label{white-space:nowrap}.lab .flex{margin:5px 0}.lab .primary{margin:0}
-@media(max-width:620px){.lab{padding:3px}.lab .tag,.lab select,.nodes button{padding:6px;font-size:11px}.lab label{font-size:11px}}
+.lab {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: safe center;
+  padding: 10px 0 10px 20px;
+}
+.lab > svg.diagram {
+  width: 100%;
+  height: auto;
+  min-height: 130px;
+  max-height: 77%;
+  overflow: hidden;
+}
+.lab .flex,
+.nodes {
+  justify-content: center;
+  font-size: 12px;
+}
+.nodes {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.nodes button {
+  background: var(--soft);
+  color: var(--muted);
+  font-size: 12px;
+  max-width: 220px;
+  border-radius: 7px;
+  padding: 7px 9px;
+}
+.nodes .active {
+  color: var(--aqua);
+  background: var(--tint);
+  box-shadow: inset 0 0 0 1px var(--aqua);
+}
+.hot {
+  cursor: pointer;
+}
+.diagram text {
+  font-weight: 550;
+  pointer-events: none;
+}
+.lab .tag {
+  padding: 7px 12px;
+}
+.lab input {
+  vertical-align: middle;
+}
+.lab small {
+  text-align: center;
+}
+.lab select {
+  max-width: 90%;
+}
+.lab label {
+  white-space: nowrap;
+}
+.lab .flex {
+  margin: 5px 0;
+}
+.lab .primary {
+  margin: 0;
+}
+@media (max-width: 620px) {
+  .lab {
+    padding: 3px;
+  }
+  .lab .tag,
+  .lab select,
+  .nodes button {
+    padding: 6px;
+    font-size: 11px;
+  }
+  .lab label {
+    font-size: 11px;
+  }
+}
