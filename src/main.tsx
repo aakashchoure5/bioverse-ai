@@ -172,6 +172,8 @@ function App() {
       : explain(r, l)) +
     (mode === 4 ? "\n" + r.steps.join(" → ") + "\n" + explain(r, l) : "");
   function check() {
+    if (location.protocol === "file:" || import.meta.env.MODE === "portable")
+      return;
     fetch("/api/status")
       .then((a) => a.json())
       .then(server)
@@ -184,7 +186,8 @@ function App() {
       import.meta.env.VITE_STUDENT;
     if (name) {
       patch({ student: name.slice(0, 40) });
-      history.replaceState(null, "", location.pathname);
+      if (location.protocol !== "file:")
+        history.replaceState(null, "", location.pathname);
     }
   }, []);
   useEffect(() => {
@@ -923,5 +926,10 @@ function App() {
   );
 }
 createRoot(document.getElementById("root")!).render(<App />);
-if (import.meta.env.PROD && "serviceWorker" in navigator)
+if (
+  import.meta.env.PROD &&
+  import.meta.env.MODE !== "portable" &&
+  location.protocol !== "file:" &&
+  "serviceWorker" in navigator
+)
   navigator.serviceWorker.register("/sw.js");
