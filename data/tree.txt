@@ -1,0 +1,158 @@
+#Cell Structure & Function|16
+@Living cell|4-3-eukaryotic-cells|cell
+cell Explore the Living Cell
+@Ancient Indian Concepts|1-1-the-science-of-biology|history
+anc Ancient Indian concepts of the cell
+para Philosophical parallels
+@Membrane Structure|5-1-components-and-structure|membrane
+mem Plasma membrane
+bilayer Phospholipid bilayer
+mosaic Fluid mosaic model
+water Hydrophilic & hydrophobic regions
+@Membrane Transport|5-2-passive-transport|membrane
+transport Membrane transport mechanisms
+diff Diffusion
+fac Facilitated diffusion
+osm Osmosis
+active Active transport
+pump Sodium–potassium pump
+bulk Macromolecule transport
+endo Endocytosis
+exo Exocytosis
+@Electrical Properties|35-2-how-neurons-communicate|membrane
+electric Electrical properties of membranes
+potential Membrane potential
+ion Ion channels
+@Protein Sorting & Transport|4-4-the-endomembrane-system-and-proteins|traffic
+sort Protein sorting
+traffic Intracellular transport
+ves Vesicular transport
+@Cell Organelles|4-3-eukaryotic-cells|cell
+nuc Nucleus
+skel Cytoskeleton
+er Endoplasmic reticulum
+rough Rough ER
+smooth Smooth ER
+mito Mitochondria
+golgi Golgi apparatus
+lyso Lysosomes
+ribo Ribosomes
+#Cell Signaling & Communication|20
+@Signals & receptors|9-1-signaling-molecules-and-cellular-receptors|signal
+horm Hormones and their receptors
+signal Extracellular signals
+response Cellular responses
+receptor Cell surface receptors
+path Conserved signaling components
+@G protein systems|9-2-propagation-of-the-signal|signal
+gpcr GPCR structure & function
+reg Regulation of ion channels
+gs Adenylyl cyclase activation
+gi Adenylyl cyclase inhibition
+plc Phospholipase activation
+messenger Second messengers
+@Control of gene activity|9-3-response-to-the-signal|signal
+tgf TGF-β receptors
+smad Smad transcription factors
+jak Cytokine receptors
+rtk Receptor tyrosine kinases
+@Cell junctions|4-6-connections-between-cells-and-cellular-activities|join
+join Cell junctions and functions
+cad Cadherin-mediated adhesion
+cat Catenin
+actin Actin-mediated contraction
+des Desmosomes and strength
+tight Tight junctions
+adh Transmembrane adhesion
+scaf Scaffold proteins
+gap Gap junctions
+electro Metabolic and electrical coupling
+plant Plasmodesmata
+@Cancer|10-4-cancer-and-the-cell-cycle|cancer
+onco Oncogenes
+tumor Tumor suppressor genes
+cancer Cancer and the cell cycle
+virus Virus-induced cancer
+meta Metastasis
+therapy Therapeutic intervention
+#Basis of Inheritance|18
+@Nuclear organization|14-2-dna-structure-and-sequencing|dna
+nuclear Nucleus and inheritance
+chrom Human chromosome structure
+dna DNA and its types
+@Cell division|10-2-the-cell-cycle|division
+division Cell division
+mitosis Mitosis and segregation
+meiosis Meiosis and segregation
+@Mendelian inheritance|12-3-laws-of-inheritance|cross
+mendel Mendelian laws
+seg Law of segregation
+assort Independent assortment
+laws Segregation vs. assortment
+non Non-Mendelian inheritance
+pun Punnett squares
+@Beyond simple ratios|12-2-characteristics-and-traits|cross
+genes Gene interaction
+multi Multiple alleles
+sex Sex-linked inheritance
+link Linkage
+co Crossing over
+#Genome Replication & Repair|18
+@Genome replication|14-3-basics-of-dna-replication|rep
+rep DNA replication
+bac Bacterial chromosome replication
+euk Eukaryotic chromosome replication
+err Replication-associated errors
+@DNA damage|14-6-dna-repair|damage
+oxid Oxidative damage
+pur Depurination
+pyr Depyrimidination
+deam Cytosine deamination
+ssb Single-strand breaks
+dsb Double-strand breaks
+@DNA repair|14-6-dna-repair|damage
+photo Photoreactivation
+exc Excision repair
+mmr Mismatch repair
+post Post-replication repair
+sos SOS response and repair
+@Genetic code|15-1-the-genetic-code|code
+code Genetic code
+codon Codons
+anti Anticodons
+stop Start and stop codons
+prop Properties of the genetic code
+deg Degeneracy
+central DNA, RNA & proteins
+trans Transcription
+translate Translation
+#Human Genetics & Disorders|18
+@Pedigree analysis|12-2-characteristics-and-traits|family
+family Family history
+sym Pedigree symbols
+construct Pedigree construction
+comp Complicated pedigree patterns
+@Mendelian diseases|12-2-characteristics-and-traits|disease
+disease Mendelian disease inheritance
+sickle Sickle cell disease
+iron Hemochromatosis
+cf Cystic fibrosis
+dmd Duchenne muscular dystrophy
+hd Huntington’s disease
+ach Achondroplasia
+pku Phenylketonuria
+@Chromosomal syndromes|13-2-chromosomal-basis-of-inherited-disorders|disease
+turner Turner syndrome
+down Down syndrome
+patau Patau syndrome
+kline Klinefelter syndrome
+@Structural aberrations|13-2-chromosomal-basis-of-inherited-disorders|aberration
+del Deletion
+dup Duplication
+inv Inversion
+loc Translocation
+ring Ring chromosomes
+@Ancient texts & genetics|1-1-the-science-of-biology|history
+janma Janma Dosha in Ayurveda
+astro Astrological interpretations
+compare Historical and modern explanations
