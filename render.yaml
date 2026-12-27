@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: bioverse-ai
+    runtime: node
+    plan: free
+    branch: main
+    region: singapore
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: off

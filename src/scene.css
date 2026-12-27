@@ -1,0 +1,7 @@
+.scene{position:absolute;inset:0;background:radial-gradient(ellipse,#113655,transparent 71%);touch-action:none}
+.scene canvas{cursor:grab}.scene canvas:active{cursor:grabbing}
+.callout{white-space:nowrap;position:absolute;transform:translate(-50%,-50%);padding:0;background:none;border:none;cursor:pointer;color:white;font:500 12px Inter,Arial}
+.callout span{display:block;position:relative;padding:7px 11px;border:1px solid #839cba66;background:#0b182be8;box-shadow:0 3px 12px #02091759;border-radius:8px}
+.callout i{position:absolute;height:1px;background:#d8efffab;left:50%;top:50%;transform-origin:0 0;pointer-events:none}
+.callout i:after{content:"";width:6px;height:6px;border-radius:100%;background:var(--ink);border:1px solid white;position:absolute;top:-3px;right:-4px;box-shadow:0 0 7px var(--ink)}
+.scene{display:grid;place-items:center;overflow:hidden}.callout{font-family:inherit}.callout:hover span,.callout.lit span{border-color:var(--ink);color:var(--ink)}.still{width:100%;height:100%;position:absolute;display:grid;place-items:center}.still img{width:100%;height:100%;position:absolute;object-fit:contain}.still small{position:absolute;bottom:5px}.outside,.inside{position:absolute;top:11%;background:#0b192ccc;color:white;padding:7px 12px;border-radius:9px}.inside{top:auto;bottom:9%}.inside b{color:#48ffbd}.outside em{color:#ff9458}
